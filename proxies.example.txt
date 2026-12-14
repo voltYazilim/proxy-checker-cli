@@ -1,0 +1,6 @@
+# Supported formats:
+# http://user:pass@host:port
+# socks5://user:pass@host:port
+# host:port:user:pass
+http://USER+country=us+mode=fast:PASS@rs.hasproxy.com:8082
+socks5://USER+country=de+mode=normal+session=chk01+time=30:PASS@rs.hasproxy.com:1082
