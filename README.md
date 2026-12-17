@@ -1,6 +1,6 @@
 # Proxy Checker CLI (HTTP/HTTPS & SOCKS5)
 
-[Türkçe Dokümantasyon (README.tr.md)](./README.tr.md)
+[Türkçe Dokümantasyon (README.tr.md)](./README.tr.md) · [Русская документация (README.ru.md)](./README.ru.md)
 
 A lightweight, concurrent command-line tool (Python & Node.js) to bulk-test **HTTP(S)** and **SOCKS5** proxies for reachability, exit IP address, and response latency (ms).
 
@@ -32,6 +32,8 @@ node check-proxies.mjs proxies.example.txt
 
 ## Free Online Proxy Diagnostic Tools
 
+- **[socks5-udp-checker](https://github.com/voltYazilim/socks5-udp-checker)** — Verify real RFC 1928 SOCKS5 UDP (WebRTC STUN `:19302` & QUIC `:443`) support
+- [Protocols & SOCKS5 UDP Reference](https://hasproxy.com/en/protocols)
 - [Bulk Proxy Checker](https://hasproxy.com/en/tools/proxy-checker) — check up to 200 proxies online
 - [Proxy Speed Test](https://hasproxy.com/en/tools/proxy-speed-test) — measure latency and throughput
 - [Proxy Rotation Test](https://hasproxy.com/en/tools/rotation-test) — verify rotating vs sticky IP sessions
@@ -40,4 +42,4 @@ node check-proxies.mjs proxies.example.txt
 
 ## Need Clean Residential Proxies?
 
-Built by **[HasProxy](https://hasproxy.com)** — Residential Proxies across 195+ countries with never-expiring pay-as-you-go GB starting at **$1/GB**, HTTP(S) & SOCKS5, rotating & sticky sessions, and instant card + crypto checkout.
+Built by **[HasProxy](https://hasproxy.com)** — Residential Proxies across 195+ countries with never-expiring pay-as-you-go GB starting at **$1/GB**, verified **SOCKS5 UDP**, rotating & sticky sessions, no KYC, and instant card + crypto checkout (**+5% crypto bonus**).
